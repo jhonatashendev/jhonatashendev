@@ -25,8 +25,9 @@ Atualmente em transição de São José do Rio Preto/SP para **Salvador/BA**, em
 - SQL, Python, Ciência de Dados e Git/GitHub (Udemy)
 - BI e Excel Completo (Hashtag)
 
-## Projeto em destaque aqui
+## Projetos em destaque aqui
 
+- **[Análise de Vendas com Python, SQL e Power BI](https://github.com/jhonatashendev/analise-vendas-python-sql)** — projeto de análise de dados criado do zero: base de vendas em CSV, análise em Python (pandas), consultas SQL e medidas DAX para o mesmo painel no Power BI.
 - **[Ludo](https://github.com/jhonatashendev/Ludo)** — jogo de Ludo online para jogar com amigos, com salas em tempo real, tabuleiro 2D e 3D, ranking e loja de moedas. Feito com React, TypeScript, Firebase, Socket.IO e Three.js.
 
 ## Contato
