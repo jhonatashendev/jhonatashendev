@@ -1,6 +1,6 @@
 # Olá, eu sou o Jhonatas Henrique 👋
 
-**Analista de Dados & BI** | Power BI • SQL • Python • Excel/VBA
+**Analista de Dados & BI** | Power BI • SQL • Python • Excel/VBA • Automação e RPA
 
 Transformo dados brutos em dashboards e automações que apoiam decisão de verdade: custos, produção, estoque e comercial.
 
@@ -10,7 +10,7 @@ Atualmente em transição de São José do Rio Preto/SP para **Salvador/BA**, em
 
 - **Power BI** com DAX e Power Query avançados: dashboards financeiros e operacionais, diagnóstico automático e acompanhamento de metas
 - **Excel avançado** com VBA e Power Query: automações, fichas técnicas e controles de produção e estoque
-- **SQL** (MySQL e SQL Server) e **Python** para automação, tratamento e análise de dados
+- **SQL** (MySQL e SQL Server) e **Python** para automação e RPA, tratamento e análise de dados
 - **R, Git/GitHub e Google Apps Script** no apoio a análises e automações
 
 ## Experiência em destaque
