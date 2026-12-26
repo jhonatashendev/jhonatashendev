@@ -18,6 +18,8 @@ Atualmente em transição de São José do Rio Preto/SP para **Salvador/BA**, em
 - **USIRIO (2025–2026)** — dashboards financeiros e operacionais, dados de produção/estoque, fichas técnicas e custos de matéria-prima. Em um case, identifiquei uma divergência de R$ 0,26/kg no custo do aço (cerca de 5 t/semana) e alinhei Compras, Custos, Ficha Técnica e Comercial em torno do dado corrigido.
 - **Regiane Pavan Fotografia (2020–2025)** — automação de rotinas e dashboards para a operação do estúdio.
 
+Estudando agora: inglês, IA aplicada a dados e fundamentos de engenharia de dados.
+
 ## Formação e certificações
 
 - Ciência de Dados — Estácio (em andamento)
